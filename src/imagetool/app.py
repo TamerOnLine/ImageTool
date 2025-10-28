@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw
 
 # ---------------- Basic UI ----------------
 st.set_page_config(page_title="ImageTool", page_icon="🖼️", layout="centered")
-st.title("🖼️ ImageTool — Resize + Circle/Ellipse Mask + Compress (Batch + Ranges)")
+st.title("🖼️ ImageTool — Resize + Mask + Compress (Batch + Ranges)")
 
 st.caption(
     "Upload one or many images → choose dimensions → optional circle/ellipse mask → compress.\n"

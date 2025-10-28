@@ -1,11 +1,16 @@
 # 🖼️ ImageTool — Batch Resize, Mask & Compress Images
 
 <p align="center">
-  <img src="https://img.shields.io/pypi/v/imagetool?style=for-the-badge" />
-  <img src="https://img.shields.io/pypi/pyversions/imagetool?style=for-the-badge" />
-  <img src="https://img.shields.io/github/license/TamerOnline/imagetool?style=for-the-badge" />
-  <img src="https://img.shields.io/pypi/dm/imagetool?style=for-the-badge" />
+  <a href="https://github.com/TamerOnLine/imagetool/stargazers"><img src="https://img.shields.io/github/stars/TamerOnLine/imagetool?style=for-the-badge" /></a>
+  <a href="https://github.com/TamerOnLine/imagetool/issues"><img src="https://img.shields.io/github/issues/TamerOnLine/imagetool?style=for-the-badge" /></a>
+  <a href="https://github.com/TamerOnLine/imagetool"><img src="https://img.shields.io/github/license/TamerOnLine/imagetool?style=for-the-badge" /></a>
   <img src="https://img.shields.io/badge/Web%20UI-Streamlit-orange?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <a href="https://pypi.org/project/imagetool/"><img src="https://img.shields.io/pypi/v/imagetool?style=for-the-badge" /></a>
+  <a href="https://pypi.org/project/imagetool/"><img src="https://img.shields.io/pypi/pyversions/imagetool?style=for-the-badge" /></a>
+  <a href="https://pypi.org/project/imagetool/"><img src="https://img.shields.io/pypi/dm/imagetool?style=for-the-badge" /></a>
 </p>
 
 **ImageTool** is a lightweight yet powerful tool for batch image processing.  
@@ -172,5 +177,6 @@ If you found this useful, consider:
 
 ## 📍 Links
 
-- PyPI: https://pypi.org/project/ImageTool/  
-- GitHub: https://github.com/TamerOnline/ImageTool  
+- PyPI: https://pypi.org/project/imagetool/
+- GitHub: https://github.com/TamerOnLine/imagetool
+
